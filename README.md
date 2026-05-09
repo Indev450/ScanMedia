@@ -1,3 +1,8 @@
+# ScanMedia
+
+Small program that scans target directory (`$HOME` by default) and stores paths to
+discovered media files into .media_files file (in JSON format)
+
 # Building
 
 Go into project root and run:
